@@ -421,9 +421,13 @@ __27/11__ - A Perfect Circle @ Suhai Music Hall :brazil: ✔️
 __29/11__ - My Dying Bride @ Fabrique Club :brazil: ✔️  
 __29/11__ - Necrot @ Fabrique Club :brazil: ✔️  
 __29/11__ - Fossilization @ Fabrique Club :brazil: ✔️  
+__05/12__ - [Primavera Sound] Lily Allen @ Autódromo de Interlagos :brazil: ✔️  
+__06/12__ - [Primavera Sound] Atarashi Gakko @ Autódromo de Interlagos :brazil: ✔️  
+__06/12__ - [Primavera Sound] Gorillaz @ Autódromo de Interlagos :brazil: ✔️  
 
 ## upcoming  
-__06/12__ - [Primavera Sound] Gorillaz @ Autódromo de Interlagos :brazil: [Ingresso](https://www.ingresse.com/primavera-sound-sp-2026/)  
+__17/12__ - Korzus @ Allianz Park :brazil: ✔️  
+__17/12__ - Kreator @ Allianz Park :brazil: ✔️  
 __17/12__ - Slayer @ Allianz Park :brazil: ✔️  
 __19/12__ - Lionel Richie @ Allianz Park :brazil: [Ingresso](https://www.eventim.com.br/event/lionel-richie-nubank-parque-21762311)  
 
