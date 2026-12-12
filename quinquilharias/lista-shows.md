@@ -450,6 +450,7 @@ __21/03__ - [Lollapalooza] The Neighbourhood @ Autódromo de Interlagos :brazil:
 __21/03__ - [Lollapalooza] Fontaines D.C. @ Autódromo de Interlagos :brazil:  
 __21/03__ - [Lollapalooza] The Prodigy @ Autódromo de Interlagos :brazil:  
 __21/03__ - [Lollapalooza] Boy Harsher @ Autódromo de Interlagos :brazil:  
+__28/03__ - Vomitory @ Jai Club :brazil: ✔️  
 __25/04__ - [Bangers Open Air] King Diamond @ Memorial da América Latina :brazil: [Ingresso](https://www.clubedoingresso.com/evento/bangersopenair2027)  
 __25/04__ - [Bangers Open Air] Emperor @ Memorial da América Latina :brazil:  
 __25/04__ - [Bangers Open Air] Soilwork @ Memorial da América Latina :brazil:  
